@@ -48,9 +48,9 @@ section:last-of-type {
   border-bottom: none;
 }
 
-/* Banner: touches the sidebar and stretches to the right edge */
+/* The "Welcome to my portfolio" banner */
 .banner {
-  background: #8cc5e6;
+  background: #4a9fd1;
   color: #ffffff;
   padding: 1.5rem;
   text-align: center;
@@ -63,7 +63,20 @@ section:last-of-type {
   margin: 0;
 }
 
-/* Projects: listed top to bottom */
+/* Titles for projects and certificates */
+.project-item h3,
+.gallery figcaption {
+  font-style: italic;
+  color: #2276a5;
+}
+
+/* Padding */
+.project-list,
+.gallery {
+  margin-top: 1.5rem;
+}
+
+/* Projects */
 .project-list {
   display: flex;
   flex-direction: column;
@@ -71,16 +84,13 @@ section:last-of-type {
   max-width: 600px;
 }
 
-/* Title above the box */
 .project-item h3 {
   margin: 0 0 0.5rem;
   font-size: 1rem;
   font-weight: normal;
-  font-style: italic;
-  color: #2276a5;
 }
 
-/* The box: icon + description */
+/* Cards */
 .project {
   display: flex;
   align-items: center;
@@ -102,7 +112,7 @@ section:last-of-type {
   margin: 0;
 }
 
-/* Certificate gallery */
+/* Certificates */
 .gallery {
   display: flex;
   flex-wrap: wrap;
@@ -118,8 +128,6 @@ section:last-of-type {
 .gallery figcaption {
   margin-bottom: 0.5rem;
   min-height: 3em;
-  color: #2276a5;
-  font-style: italic;
 }
 
 .gallery img {
@@ -128,13 +136,7 @@ section:last-of-type {
   border: 4px solid #cfe8f7;
 }
 
-/* Space between section descriptions and their content */
-.project-list,
-.gallery {
-  margin-top: 1.5rem;
-}
-
-/* Tablet: move the menu above the content. */
+/* For wide tablet screens */
 @media (max-width: 56rem) {
   .portfolio {
     grid-template-columns: minmax(0, 1fr);
@@ -147,7 +149,7 @@ section:last-of-type {
   }
 }
 
-/* Phone: leave more room for content. */
+/* For small phone screens */
 @media (max-width: 36rem) {
   nav {
     padding: 0.75rem;
